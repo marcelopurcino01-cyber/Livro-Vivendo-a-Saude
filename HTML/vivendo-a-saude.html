@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Vivendo a Saúde — Marcelo Purcino</title>
+<style>
+  :root {
+    --dark-green: #16351f;
+    --mid-green: #1f4d2c;
+    --gold: #e0a52c;
+    --cream: #f4efe2;
+    --wine: #6d1f3a;
+  }
+  * { box-sizing: border-box; }
+  html, body {
+    margin: 0;
+    padding: 0;
+    background: var(--dark-green);
+    font-family: -apple-system, "Segoe UI", Roboto, sans-serif;
+  }
+  .page {
+    max-width: 640px;
+    margin: 0 auto;
+    background: var(--cream);
+    min-height: 100vh;
+    padding-bottom: 110px; /* espaço pra barra fixa não cobrir o rodapé do cartaz */
+    position: relative;
+  }
+  .poster {
+    display: block;
+    width: 100%;
+    height: auto;
+  }
+  .buy-bar {
+    position: sticky;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    background: var(--dark-green);
+    padding: 14px 18px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 14px;
+    box-shadow: 0 -6px 18px rgba(0,0,0,0.35);
+    z-index: 10;
+  }
+  .buy-btn {
+    flex: 1;
+    max-width: 420px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-decoration: none;
+    background: var(--mid-green);
+    border: 1px solid rgba(224,165,44,0.5);
+    border-radius: 10px;
+    padding: 14px 20px;
+    transition: transform 0.15s ease, background 0.15s ease;
+  }
+  .buy-btn:hover {
+    background: #245c34;
+    transform: translateY(-2px);
+  }
+  .buy-btn:active {
+    transform: translateY(0);
+  }
+  .buy-btn .main {
+    color: #ffffff;
+    font-size: 17px;
+    font-weight: 700;
+    letter-spacing: 0.3px;
+  }
+  .buy-btn .sub {
+    color: var(--gold);
+    font-size: 12.5px;
+    font-weight: 600;
+    margin-top: 2px;
+  }
+  .lock-icon {
+    color: var(--gold);
+    font-size: 20px;
+    flex-shrink: 0;
+  }
+
+  /* Barra flutuante extra no topo pra quem rolar a página inteira e perder a barra de baixo de vista */
+  .top-nudge {
+    position: fixed;
+    top: 14px;
+    right: 14px;
+    background: var(--gold);
+    color: var(--dark-green);
+    font-weight: 700;
+    font-size: 12px;
+    padding: 8px 12px;
+    border-radius: 20px;
+    text-decoration: none;
+    box-shadow: 0 3px 10px rgba(0,0,0,0.3);
+    z-index: 20;
+    opacity: 0;
+    pointer-events: none;
+    transition: opacity 0.25s ease;
+  }
+  .top-nudge.show {
+    opacity: 1;
+    pointer-events: auto;
+  }
+</style>
+</head>
+<body>
+
+  <a href="https://pay.kiwify.com.br/GI92UIO" target="_blank" rel="noopener" class="top-nudge" id="topNudge">Comprar agora ↑</a>
+
+  <div class="page">
+    <img class="poster" src="cartaz-vivendo-a-saude.png" alt="Cartaz do livro Vivendo a Saúde, de Marcelo Purcino">
+
+    <div class="buy-bar">
+      <span class="lock-icon">🔒</span>
+      <a href="https://pay.kiwify.com.br/GI92UIO" target="_blank" rel="noopener" class="buy-btn">
+        <span class="main">COMPRE AGORA</span>
+        <span class="sub">Acesso imediato · Pagamento 100% seguro</span>
+      </a>
+    </div>
+  </div>
+
+  <script>
+    // mostra o aviso no topo só quando a barra de compra fixa já saiu da tela visível
+    const nudge = document.getElementById('topNudge');
+    window.addEventListener('scroll', () => {
+      nudge.classList.toggle('show', window.scrollY > 400);
+    });
+  </script>
+
+</body>
+</html>
