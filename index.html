@@ -6,7 +6,7 @@
 <meta name="color-scheme" content="light dark">
 <link rel="icon" href="data:,">
 <title>Vivendo a Saúde — Marcelo Purcino | Guia prático para uma vida mais leve e saudável</title>
-<meta name="description" content="Vivendo a Saúde, de Marcelo Purcino: um guia prático, completo e baseado em evidências para uma vida mais leve e saudável. Pagamento seguro e acesso imediato após a compra.">
+<meta name="description" content="Vivendo a Saúde, de Marcelo Purcino: e-book em PDF por R$ 9,90 para todo o Brasil. Um guia prático, completo e baseado em evidências para uma vida mais leve e saudável, com acesso imediato após a compra.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;0,800;1,600&family=Public+Sans:wght@400;600;700;800&display=swap" rel="stylesheet">
@@ -68,6 +68,10 @@ a{color:inherit}
 .chamada{margin-top:18px;font-size:clamp(17px,2.4vw,20px);color:rgba(255,255,255,.87);max-width:560px}
 .abertura .btn-row{margin-top:32px;max-width:580px}
 .nota{margin-top:16px;font-size:14.5px;color:rgba(255,255,255,.72)}
+.preco{margin-top:24px;display:flex;align-items:baseline;gap:12px;flex-wrap:wrap}
+.preco .valor{font-family:"Playfair Display",Georgia,serif;font-size:clamp(40px,6vw,54px);font-weight:800;color:#e7d3a3;line-height:1}
+.preco .detalhe{font-size:15.5px;font-weight:700;color:rgba(255,255,255,.88)}
+@media(max-width:919px){.preco{justify-content:center}}
 @media(max-width:919px){.abertura .texto{text-align:center}.chamada{margin-left:auto;margin-right:auto}.abertura .btn-row{margin-left:auto;margin-right:auto}}
 
 /* capa do livro */
@@ -167,6 +171,8 @@ section h2.titulo{font-size:clamp(30px,4.6vw,42px);font-weight:800;margin-top:10
 /* chamada final */
 .final{margin-top:64px;background:radial-gradient(700px 380px at 50% -20%,#14634a 0%,transparent 65%),linear-gradient(160deg,var(--deep),var(--deep2));color:#fff;border-radius:30px;padding:52px 26px;text-align:center}
 .final h2{font-size:clamp(29px,4.6vw,40px);font-weight:800;max-width:620px;margin:14px auto 0}
+.final .preco-final{margin-top:16px;font-size:18px;color:rgba(255,255,255,.9)}
+.final .preco-final b{color:#e7d3a3;font-size:24px}
 .final .btn-row{max-width:640px;margin:32px auto 0}
 .final .modelo{margin-top:36px;padding-top:30px;border-top:1px solid rgba(255,255,255,.16);color:rgba(255,255,255,.78);font-size:15px}
 .final .modelo .btn{margin-top:16px;min-height:48px;padding:11px 24px;font-size:15px}
@@ -190,7 +196,7 @@ footer a{font-weight:700;color:var(--green);text-decoration:none;padding:8px 4px
       <span class="selo" aria-hidden="true">
         <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M5 19C5 10 11 4.5 20 4c.5 9-5 15-14 15" stroke-linecap="round"/><path d="M5 19c3-6 7-9.5 11-11.5" stroke-linecap="round"/></svg>
       </span>
-      <span><b>Vivendo a Saúde</b><span class="sub">O livro de Marcelo Purcino</span></span>
+      <span><b>Vivendo a Saúde</b><span class="sub">E-book em PDF · R$ 9,90</span></span>
     </a>
     <a class="btn btn-wa" href="https://pay.kiwify.com.br/GI92UIO" target="_blank" rel="noreferrer">Comprar agora</a>
   </div>
@@ -210,9 +216,10 @@ footer a{font-weight:700;color:var(--green);text-decoration:none;padding:8px 4px
       </div>
 
       <div class="texto">
-        <span class="pilula">Livro de Marcelo Purcino</span>
+        <span class="pilula">E-book em PDF · de Marcelo Purcino</span>
         <h1>Vivendo <em>a Saúde</em></h1>
         <p class="chamada">Transforme seus hábitos, transforme sua vida: um guia prático, completo e baseado em evidências para uma vida mais leve e saudável.</p>
+        <p class="preco"><span class="valor">R$ 9,90</span><span class="detalhe">e-book em PDF, para todo o Brasil</span></p>
         <div class="btn-row">
           <a class="btn btn-wa" href="https://pay.kiwify.com.br/GI92UIO" target="_blank" rel="noreferrer">
             <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M6 8h15l-1.5 9h-12z" stroke-linejoin="round"/><path d="M6 8 5 3H2" stroke-linecap="round" stroke-linejoin="round"/><circle cx="9" cy="20" r="1.6"/><circle cx="17" cy="20" r="1.6"/></svg>
@@ -220,7 +227,7 @@ footer a{font-weight:700;color:var(--green);text-decoration:none;padding:8px 4px
           </a>
           <a class="btn btn-ghost" href="#sobre">Conhecer o livro</a>
         </div>
-        <p class="nota">Pagamento 100% seguro e acesso imediato após a compra. Dúvidas? Fale no WhatsApp (11) 98560-4901.</p>
+        <p class="nota">O envio é em PDF, com acesso imediato após a compra — você lê no celular ou no computador, de qualquer lugar do Brasil. Pagamento 100% seguro. Dúvidas? Fale no WhatsApp (11) 98560-4901.</p>
       </div>
     </div>
   </div>
@@ -236,7 +243,7 @@ footer a{font-weight:700;color:var(--green);text-decoration:none;padding:8px 4px
       <h2 class="titulo">Alimentos que transformam<br>seus dias</h2>
       <div class="sobre-grid">
         <div class="sobre-texto">
-          <p><strong>Vivendo a Saúde</strong>, de <strong>Marcelo Purcino</strong>, é um guia prático para uma vida mais leve e saudável: alimentos que transformam seus dias, com linguagem simples e acessível e dicas práticas para a rotina.</p>
+          <p><strong>Vivendo a Saúde</strong>, de <strong>Marcelo Purcino</strong>, é um <strong>e-book em PDF</strong> e um guia prático para uma vida mais leve e saudável: alimentos que transformam seus dias, com linguagem simples e acessível e dicas práticas para a rotina. Por <strong>R$ 9,90</strong>, para todo o Brasil.</p>
           <p>Você entende os fatores de risco e como proteger sua saúde de forma natural — da pressão arterial e do equilíbrio da glicemia às receitas deliciosas de sucos, chás, sopas e pratos leves para todos os dias, com mitos e verdades para escolhas melhores.</p>
           <ul class="temas">
             <li><b>Prevenção de doenças</b><span>Entenda os fatores de risco e proteja sua saúde de forma natural.</span></li>
@@ -305,13 +312,13 @@ footer a{font-weight:700;color:var(--green);text-decoration:none;padding:8px 4px
         </li>
         <li>
           <p class="num">2</p>
-          <h3>Pague com segurança</h3>
+          <h3>Pague R$ 9,90 com segurança</h3>
           <p>Pagamento 100% seguro na página de compra, do jeito mais simples para você.</p>
         </li>
         <li>
           <p class="num">3</p>
-          <h3>Comece a ler</h3>
-          <p>Acesso imediato após a compra: confirmou, já pode abrir o Vivendo a Saúde e começar.</p>
+          <h3>Receba o PDF e comece a ler</h3>
+          <p>Como é um e-book, o envio é em PDF, com acesso imediato após a compra: confirmou, já pode abrir o Vivendo a Saúde no celular ou no computador e começar.</p>
         </li>
       </ol>
     </div>
@@ -334,7 +341,7 @@ footer a{font-weight:700;color:var(--green);text-decoration:none;padding:8px 4px
             <button type="button" class="opcao" aria-pressed="false" data-valor="duvida">Tirar uma dúvida</button>
           </div>
 
-          <span class="rotulo" id="rotulo-qtd">Quantidade de exemplares</span>
+          <span class="rotulo" id="rotulo-qtd">Quantidade</span>
           <div class="qtd" role="group" aria-labelledby="rotulo-qtd">
             <button type="button" id="qtd-menos" aria-label="Diminuir quantidade">−</button>
             <output id="qtd-valor" aria-live="polite">1</output>
@@ -344,7 +351,7 @@ footer a{font-weight:700;color:var(--green);text-decoration:none;padding:8px 4px
           <label class="rotulo" for="nome">Seu nome <span style="font-weight:400;color:var(--muted)">(opcional)</span></label>
           <input class="campo" id="nome" type="text" autocomplete="name" placeholder="Como podemos te chamar?" maxlength="60">
 
-          <label class="rotulo" for="cidade">Sua cidade e estado <span style="font-weight:400;color:var(--muted)">(opcional, ajuda na entrega)</span></label>
+          <label class="rotulo" for="cidade">Sua cidade e estado <span style="font-weight:400;color:var(--muted)">(opcional)</span></label>
           <input class="campo" id="cidade" type="text" autocomplete="address-level2" placeholder="Ex.: São Paulo/SP" maxlength="60">
         </div>
 
@@ -370,15 +377,15 @@ footer a{font-weight:700;color:var(--green);text-decoration:none;padding:8px 4px
       <div class="perguntas">
         <details>
           <summary>Como compro o livro?<span class="mais" aria-hidden="true">+</span></summary>
-          <p>Toque em “Comprar agora” aqui da página e você vai direto para a página de compra segura. Confirmado o pagamento, o acesso é imediato.</p>
+          <p>Toque em “Comprar agora” aqui da página e você vai direto para a página de compra segura. O e-book custa R$ 9,90 e, confirmado o pagamento, o acesso é imediato.</p>
         </details>
         <details>
-          <summary>O pagamento é seguro? Quando recebo?<span class="mais" aria-hidden="true">+</span></summary>
-          <p>Sim: pagamento 100% seguro na página de compra e acesso imediato após a compra. Se preferir, tire dúvidas antes no WhatsApp (11) 98560-4901.</p>
+          <summary>É livro físico ou e-book? Como recebo?<span class="mais" aria-hidden="true">+</span></summary>
+          <p>É um e-book: o envio é em PDF, com acesso imediato após a compra, para todo o Brasil. Você lê no celular ou no computador, sem esperar entrega. O pagamento é 100% seguro na página de compra; se preferir, tire dúvidas antes no WhatsApp (11) 98560-4901.</p>
         </details>
         <details>
           <summary>Posso comprar para dar de presente?<span class="mais" aria-hidden="true">+</span></summary>
-          <p>Pode — é um presente que pode mudar vidas, para todas as idades e estilos de vida. Se quiser ajuda para presentear, chame no WhatsApp.</p>
+          <p>Pode — é um presente que pode mudar vidas, para todas as idades e estilos de vida. Como o envio é em PDF, chega na hora, em qualquer lugar do Brasil. Se quiser ajuda para presentear, chame no WhatsApp.</p>
         </details>
         <details>
           <summary>Posso tirar dúvidas antes de comprar?<span class="mais" aria-hidden="true">+</span></summary>
@@ -393,6 +400,7 @@ footer a{font-weight:700;color:var(--green);text-decoration:none;padding:8px 4px
     <div class="final">
       <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="#e7d3a3" stroke-width="1.5" aria-hidden="true"><path d="M5 19C5 10 11 4.5 20 4c.5 9-5 15-14 15" stroke-linecap="round"/><path d="M5 19c3-6 7-9.5 11-11.5" stroke-linecap="round"/></svg>
       <h2>Comece hoje a viver a saúde, um passo de cada vez.</h2>
+      <p class="preco-final">E-book em PDF por apenas <b>R$ 9,90</b>, para todo o Brasil.</p>
       <div class="btn-row">
         <a class="btn btn-wa" href="https://pay.kiwify.com.br/GI92UIO" target="_blank" rel="noreferrer">Comprar agora</a>
         <a class="btn btn-ghost" href="#montar">Montar minha mensagem</a>
@@ -414,7 +422,7 @@ footer a{font-weight:700;color:var(--green);text-decoration:none;padding:8px 4px
   <div class="wrap barra-in">
     <div class="info">
       <b>Vivendo a Saúde</b>
-      <span>Acesso imediato após a compra</span>
+      <span>E-book em PDF · R$ 9,90 · acesso imediato</span>
     </div>
     <a class="btn btn-wa" href="https://pay.kiwify.com.br/GI92UIO" target="_blank" rel="noreferrer">Comprar agora</a>
   </div>
@@ -481,15 +489,15 @@ footer a{font-weight:700;color:var(--green);text-decoration:none;padding:8px 4px
     var saudacao = nome.value.trim() ? "Olá! Meu nome é " + nome.value.trim() + "." : "Olá!";
     linhas.push(saudacao);
     if(quero === "comprar"){
-      linhas.push("Quero comprar " + exemplares() + " do livro Vivendo a Saúde.");
-      linhas.push("Pode me passar o preço e como faço para receber?");
+      linhas.push("Quero comprar " + exemplares() + " do e-book Vivendo a Saúde, em PDF, por R$ 9,90.");
+      linhas.push("Pode me confirmar como recebo o PDF depois da compra?");
     } else if(quero === "preco"){
-      linhas.push("Quero saber o preço do livro Vivendo a Saúde" + (qtd > 1 ? " (" + exemplares() + ")" : "") + " e como funciona a entrega.");
+      linhas.push("Vi que o e-book Vivendo a Saúde, em PDF, custa R$ 9,90" + (qtd > 1 ? " (" + exemplares() + ")" : "") + ". Pode me confirmar e me dizer como recebo?");
     } else if(quero === "presente"){
-      linhas.push("Quero dar o livro Vivendo a Saúde de presente (" + exemplares() + ").");
-      linhas.push("Pode me passar o preço e como combinamos a entrega?");
+      linhas.push("Quero dar o e-book Vivendo a Saúde, em PDF, de presente (" + exemplares() + ", R$ 9,90 cada).");
+      linhas.push("Pode me ajudar a presentear?");
     } else {
-      linhas.push("Tenho uma dúvida sobre o livro Vivendo a Saúde. Pode me ajudar?");
+      linhas.push("Tenho uma dúvida sobre o e-book Vivendo a Saúde, em PDF, de R$ 9,90. Pode me ajudar?");
     }
     if(cidade.value.trim()){
       linhas.push("Sou de " + cidade.value.trim() + ".");
