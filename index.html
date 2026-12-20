@@ -6,7 +6,7 @@
 <meta name="color-scheme" content="light dark">
 <link rel="icon" href="data:,">
 <title>Vivendo a Saúde — Marcelo Purcino | Guia prático para uma vida mais leve e saudável</title>
-<meta name="description" content="Vivendo a Saúde, de Marcelo Purcino: e-book em PDF por R$ 9,90 para todo o Brasil. Um guia prático, completo e baseado em evidências para uma vida mais leve e saudável, com acesso imediato após a compra.">
+<meta name="description" content="Vivendo a Saúde, de Marcelo Purcino: e-book em PDF por R$ 9,90 para todo o Brasil. Um guia prático, completo e baseado em evidências para uma vida mais leve e saudável, enviado automaticamente para o seu e-mail após o pagamento.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;0,800;1,600&family=Public+Sans:wght@400;600;700;800&display=swap" rel="stylesheet">
@@ -16,7 +16,7 @@
   --ink:#183026; --muted:#50665a; --line:#d6e4d4;
   --deep:#04382a; --deep2:#064e3b; --green:#177a52; --mint:#34d399;
   --gold:#b9822c; --gold-soft:#f3e5c8; --gold-ink:#7a5410;
-  --wa:#1da851; --wa-dark:#128c4a;
+  --comprar:#1da851; --comprar-dark:#128c4a;
   --shadow:0 20px 46px rgba(4,56,42,.16);
 }
 @media (prefers-color-scheme:dark){
@@ -37,8 +37,8 @@ a{color:inherit}
 .wrap{max-width:1120px;margin:0 auto;padding:0 20px}
 .btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;min-height:54px;padding:14px 26px;border-radius:999px;font-weight:800;font-size:16px;text-decoration:none;border:2px solid transparent;cursor:pointer;transition:transform .15s ease,background .15s ease;font-family:inherit}
 .btn:active{transform:scale(.98)}
-.btn-wa{background:var(--wa);color:#fff;box-shadow:0 12px 26px rgba(29,168,81,.35)}
-.btn-wa:hover{background:var(--wa-dark)}
+.btn-comprar{background:var(--comprar);color:#fff;box-shadow:0 12px 26px rgba(29,168,81,.35)}
+.btn-comprar:hover{background:var(--comprar-dark)}
 .btn-ghost{border-color:rgba(255,255,255,.55);color:#fff;background:transparent}
 .btn-ghost:hover{background:rgba(255,255,255,.1)}
 .btn-gold{background:var(--gold);color:#fff}
@@ -108,7 +108,7 @@ section h2.titulo{font-size:clamp(30px,4.6vw,42px);font-weight:800;margin-top:10
 .passo-dia span{font-size:13.5px;color:var(--muted)}
 .passo-dia .marca-ok{margin-left:auto;width:26px;height:26px;flex:none;border-radius:50%;border:2px solid var(--line);display:grid;place-items:center;color:#fff;font-size:14px;font-weight:800}
 .passo-dia[aria-pressed="true"]{border-color:var(--green);background:color-mix(in srgb,var(--mint) 16%,var(--surface))}
-.passo-dia[aria-pressed="true"] .marca-ok{background:var(--wa);border-color:var(--wa)}
+.passo-dia[aria-pressed="true"] .marca-ok{background:var(--comprar);border-color:var(--comprar)}
 .resumo-dia{margin-top:18px;background:var(--gold-soft);border-radius:16px;padding:16px 18px;font-size:15.5px;color:var(--gold-ink)}
 .resumo-dia b{color:inherit}
 
@@ -127,30 +127,6 @@ section h2.titulo{font-size:clamp(30px,4.6vw,42px);font-weight:800;margin-top:10
 .como .num{font-family:"Playfair Display",Georgia,serif;font-size:44px;font-weight:800;color:var(--gold);line-height:1}
 .como h3{font-size:20px;margin-top:14px;font-family:"Public Sans",sans-serif;font-weight:800}
 .como p{margin-top:8px;color:var(--muted)}
-
-/* montar mensagem */
-.montador{margin-top:34px;display:grid;gap:0;overflow:hidden;padding:0}
-@media(min-width:920px){.montador{grid-template-columns:1.1fr .9fr}}
-.montador-form{padding:30px}
-@media(min-width:920px){.montador-form{padding:38px}}
-.rotulo{display:block;font-weight:800;margin:22px 0 10px}
-.rotulo:first-child{margin-top:0}
-.opcoes{display:flex;flex-wrap:wrap;gap:9px}
-.opcao{min-height:46px;padding:10px 18px;border-radius:999px;border:1.5px solid var(--line);background:var(--surface);color:var(--ink);font-family:inherit;font-size:15px;font-weight:700;cursor:pointer}
-.opcao[aria-pressed="true"]{background:var(--deep2);border-color:var(--deep2);color:#fff}
-@media (prefers-color-scheme:dark){.opcao[aria-pressed="true"]{background:var(--mint);border-color:var(--mint);color:#04241a}}
-.qtd{display:inline-flex;align-items:center;gap:4px;border:1.5px solid var(--line);border-radius:999px;padding:4px;background:var(--surface)}
-.qtd button{width:44px;height:44px;border-radius:50%;border:0;background:var(--surface2);color:var(--ink);font-size:21px;font-weight:800;cursor:pointer;font-family:inherit}
-.qtd output{min-width:52px;text-align:center;font-weight:800;font-size:17px}
-.campo{width:100%;min-height:52px;border:1.5px solid var(--line);border-radius:14px;background:var(--bg);color:var(--ink);padding:13px 16px;font-family:inherit;font-size:16px}
-.campo:focus{outline:2px solid var(--green);outline-offset:1px}
-.previa{background:var(--deep);color:#fff;padding:30px;display:flex;flex-direction:column}
-@media(min-width:920px){.previa{padding:38px}}
-.previa h3{font-size:22px}
-.previa .balao{margin-top:18px;background:#dcf8c6;color:#17301f;border-radius:4px 18px 18px 18px;padding:16px 18px;font-size:15.5px;white-space:pre-line;box-shadow:0 8px 20px rgba(0,0,0,.25)}
-.previa .btn{margin-top:auto;padding-top:14px;padding-bottom:14px}
-.previa .espaco{height:24px}
-.previa small{margin-top:12px;color:rgba(255,255,255,.72);font-size:13.5px;text-align:center}
 
 /* perguntas */
 .perguntas{margin-top:32px;background:var(--surface);border:1px solid var(--line);border-radius:24px;padding:6px 26px}
@@ -192,7 +168,7 @@ footer a{font-weight:700;color:var(--green);text-decoration:none;padding:8px 4px
       </span>
       <span><b>Vivendo a Saúde</b><span class="sub">E-book em PDF · R$ 9,90</span></span>
     </a>
-    <a class="btn btn-wa" href="https://pay.kiwify.com.br/GI92UIO" target="_blank" rel="noreferrer">Comprar agora</a>
+    <a class="btn btn-comprar" href="https://pay.kiwify.com.br/GI92UIO" target="_blank" rel="noreferrer">Comprar agora</a>
   </div>
 </header>
 
@@ -214,13 +190,13 @@ footer a{font-weight:700;color:var(--green);text-decoration:none;padding:8px 4px
         <p class="chamada">Transforme seus hábitos, transforme sua vida: um guia prático, completo e baseado em evidências para uma vida mais leve e saudável.</p>
         <p class="preco"><span class="valor">R$ 9,90</span><span class="detalhe">e-book em PDF, para todo o Brasil</span></p>
         <div class="btn-row">
-          <a class="btn btn-wa" href="https://pay.kiwify.com.br/GI92UIO" target="_blank" rel="noreferrer">
+          <a class="btn btn-comprar" href="https://pay.kiwify.com.br/GI92UIO" target="_blank" rel="noreferrer">
             <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M6 8h15l-1.5 9h-12z" stroke-linejoin="round"/><path d="M6 8 5 3H2" stroke-linecap="round" stroke-linejoin="round"/><circle cx="9" cy="20" r="1.6"/><circle cx="17" cy="20" r="1.6"/></svg>
             Comprar agora
           </a>
           <a class="btn btn-ghost" href="#sobre">Conhecer o livro</a>
         </div>
-        <p class="nota">O envio é em PDF, com acesso imediato após a compra — você lê no celular ou no computador, de qualquer lugar do Brasil. Pagamento 100% seguro. Dúvidas? Fale no WhatsApp (11) 98560-4901.</p>
+        <p class="nota">Você recebe por e-mail: na compra, informe o e-mail para onde quer receber o e-book. Confirmado o pagamento, a plataforma envia o PDF automaticamente para esse e-mail — você lê no celular ou no computador, de qualquer lugar do Brasil. Pagamento 100% seguro.</p>
       </div>
     </div>
   </div>
@@ -247,8 +223,8 @@ footer a{font-weight:700;color:var(--green);text-decoration:none;padding:8px 4px
             <cite>— Marcelo Purcino, autor</cite>
           </blockquote>
           <div class="btn-row" style="margin-top:28px;max-width:560px">
-            <a class="btn btn-wa" href="https://wa.me/5511985604901?text=Ol%C3%A1!%20Quero%20saber%20mais%20sobre%20o%20livro%20Vivendo%20a%20Sa%C3%BAde." target="_blank" rel="noreferrer">Perguntar no WhatsApp</a>
-            <a class="btn btn-outline" href="#montar">Montar meu pedido</a>
+            <a class="btn btn-comprar" href="https://pay.kiwify.com.br/GI92UIO" target="_blank" rel="noreferrer">Comprar agora</a>
+            <a class="btn btn-outline" href="#perguntas">Perguntas frequentes</a>
           </div>
         </div>
 
@@ -289,96 +265,55 @@ footer a{font-weight:700;color:var(--green);text-decoration:none;padding:8px 4px
   </section>
 
   <!-- Como comprar -->
-  <section aria-labelledby="como-titulo">
+  <section id="como" aria-labelledby="como-titulo">
     <div class="wrap">
       <p class="kicker">Como comprar</p>
-      <h2 class="titulo" id="como-titulo">Em três passos, com acesso imediato</h2>
+      <h2 class="titulo" id="como-titulo">Em três passos, você recebe por e-mail</h2>
       <ol class="como">
         <li>
           <p class="num">1</p>
           <h3>Toque em “Comprar agora”</h3>
-          <p>Você vai direto para a página de compra segura do livro.</p>
+          <p>Você vai direto para a página de compra segura do livro, por R$ 9,90.</p>
         </li>
         <li>
           <p class="num">2</p>
-          <h3>Pague R$ 9,90 com segurança</h3>
-          <p>Pagamento 100% seguro na página de compra, do jeito mais simples para você.</p>
+          <h3>Informe seu e-mail e pague</h3>
+          <p>Na compra, coloque o e-mail para onde quer receber o e-book e pague R$ 9,90 com segurança.</p>
         </li>
         <li>
           <p class="num">3</p>
-          <h3>Receba o PDF e comece a ler</h3>
-          <p>Como é um e-book, o envio é em PDF, com acesso imediato após a compra: confirmou, já pode abrir o Vivendo a Saúde no celular ou no computador e começar.</p>
+          <h3>Receba o PDF no seu e-mail</h3>
+          <p>Confirmado o pagamento, a plataforma envia o e-book em PDF automaticamente para o e-mail que você informou. É só abrir e começar a ler no celular ou no computador.</p>
         </li>
       </ol>
     </div>
   </section>
 
-  <!-- Montar mensagem -->
-  <section id="montar" aria-labelledby="montar-titulo">
-    <div class="wrap">
-      <p class="kicker">Monte sua mensagem</p>
-      <h2 class="titulo" id="montar-titulo">Peça do seu jeito, em segundos</h2>
-      <p class="lead">Escolha o que você quer, veja a mensagem pronta ao lado e toque no botão. Ela abre no seu WhatsApp — você só aperta enviar.</p>
-
-      <div class="cartao montador">
-        <div class="montador-form">
-          <span class="rotulo" id="rotulo-quero">Eu quero…</span>
-          <div class="opcoes" role="group" aria-labelledby="rotulo-quero" id="opcoes-quero">
-            <button type="button" class="opcao" aria-pressed="true" data-valor="comprar">Comprar o livro</button>
-            <button type="button" class="opcao" aria-pressed="false" data-valor="preco">Saber o preço</button>
-            <button type="button" class="opcao" aria-pressed="false" data-valor="presente">Dar de presente</button>
-            <button type="button" class="opcao" aria-pressed="false" data-valor="duvida">Tirar uma dúvida</button>
-          </div>
-
-          <span class="rotulo" id="rotulo-qtd">Quantidade</span>
-          <div class="qtd" role="group" aria-labelledby="rotulo-qtd">
-            <button type="button" id="qtd-menos" aria-label="Diminuir quantidade">−</button>
-            <output id="qtd-valor" aria-live="polite">1</output>
-            <button type="button" id="qtd-mais" aria-label="Aumentar quantidade">+</button>
-          </div>
-
-          <label class="rotulo" for="nome">Seu nome <span style="font-weight:400;color:var(--muted)">(opcional)</span></label>
-          <input class="campo" id="nome" type="text" autocomplete="name" placeholder="Como podemos te chamar?" maxlength="60">
-
-          <label class="rotulo" for="cidade">Sua cidade e estado <span style="font-weight:400;color:var(--muted)">(opcional)</span></label>
-          <input class="campo" id="cidade" type="text" autocomplete="address-level2" placeholder="Ex.: São Paulo/SP" maxlength="60">
-        </div>
-
-        <div class="previa">
-          <h3>Sua mensagem</h3>
-          <p class="balao" id="previa-texto"></p>
-          <div class="espaco"></div>
-          <a class="btn btn-wa" id="enviar-wa" href="#" target="_blank" rel="noreferrer">
-            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38a9.9 9.9 0 0 0 4.74 1.21h.01c5.46 0 9.9-4.45 9.9-9.91 0-2.65-1.03-5.14-2.9-7.01A9.83 9.83 0 0 0 12.04 2m0 18.13h-.01a8.2 8.2 0 0 1-4.19-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.2 8.2 0 0 1-1.26-4.38c0-4.54 3.7-8.24 8.25-8.24 2.2 0 4.27.86 5.82 2.42a8.18 8.18 0 0 1 2.41 5.83c0 4.54-3.7 8.23-8.23 8.23m4.52-6.16c-.25-.13-1.47-.72-1.69-.81-.23-.08-.39-.12-.56.13-.16.24-.64.8-.78.97-.14.16-.29.18-.54.06-.25-.13-1.05-.39-1.99-1.23-.74-.66-1.23-1.47-1.38-1.72-.14-.25-.01-.38.11-.51.11-.11.25-.29.37-.43.12-.15.16-.25.25-.41.08-.17.04-.31-.02-.43-.06-.13-.56-1.35-.77-1.84-.2-.48-.41-.42-.56-.43h-.48c-.17 0-.43.06-.66.31-.22.25-.86.85-.86 2.07 0 1.22.89 2.4 1.01 2.56.12.17 1.75 2.67 4.23 3.74.59.26 1.05.41 1.41.52.6.19 1.13.16 1.56.1.48-.07 1.47-.6 1.67-1.18.21-.58.21-1.07.15-1.18-.06-.1-.23-.16-.48-.29"/></svg>
-            Enviar pelo WhatsApp
-          </a>
-          <small>Atendimento direto no (11) 98560-4901</small>
-        </div>
-      </div>
-    </div>
-  </section>
-
   <!-- Perguntas -->
-  <section aria-labelledby="perguntas-titulo">
+  <section id="perguntas" aria-labelledby="perguntas-titulo">
     <div class="wrap">
       <p class="kicker">Perguntas frequentes</p>
-      <h2 class="titulo" id="perguntas-titulo">Antes de pedir</h2>
+      <h2 class="titulo" id="perguntas-titulo">Tire suas dúvidas</h2>
       <div class="perguntas">
         <details>
           <summary>Como compro o livro?<span class="mais" aria-hidden="true">+</span></summary>
-          <p>Toque em “Comprar agora” aqui da página e você vai direto para a página de compra segura. O e-book custa R$ 9,90 e, confirmado o pagamento, o acesso é imediato.</p>
+          <p>Toque em “Comprar agora” aqui da página e você vai direto para a página de compra segura. O e-book custa R$ 9,90, para todo o Brasil.</p>
         </details>
         <details>
-          <summary>É livro físico ou e-book? Como recebo?<span class="mais" aria-hidden="true">+</span></summary>
-          <p>É um e-book: o envio é em PDF, com acesso imediato após a compra, para todo o Brasil. Você lê no celular ou no computador, sem esperar entrega. O pagamento é 100% seguro na página de compra; se preferir, tire dúvidas antes no WhatsApp (11) 98560-4901.</p>
+          <summary>Como recebo o e-book?<span class="mais" aria-hidden="true">+</span></summary>
+          <p>Por e-mail. Na hora da compra, você informa o e-mail para onde quer receber o livro. Confirmado o pagamento, a plataforma envia o e-book em PDF automaticamente para esse e-mail. Você lê no celular ou no computador, sem esperar entrega.</p>
+        </details>
+        <details>
+          <summary>É livro físico ou e-book?<span class="mais" aria-hidden="true">+</span></summary>
+          <p>É um e-book em PDF, enviado por e-mail depois do pagamento. Não há envio pelos Correios nem espera de entrega.</p>
         </details>
         <details>
           <summary>Posso comprar para dar de presente?<span class="mais" aria-hidden="true">+</span></summary>
-          <p>Pode — é um presente que pode mudar vidas, para todas as idades e estilos de vida. Como o envio é em PDF, chega na hora, em qualquer lugar do Brasil. Se quiser ajuda para presentear, chame no WhatsApp.</p>
+          <p>Pode — é um presente que pode mudar vidas, para todas as idades e estilos de vida. Você tem duas opções: colocar o seu próprio e-mail na compra, receber o PDF e depois enviar para a pessoa presenteada; ou cadastrar direto o e-mail dela, e a plataforma envia para ela automaticamente — mas, nesse caso, ela não vai saber quem deu o presente.</p>
         </details>
         <details>
-          <summary>Posso tirar dúvidas antes de comprar?<span class="mais" aria-hidden="true">+</span></summary>
-          <p>Pode, e deve. Chame no WhatsApp (11) 98560-4901 e pergunte o que quiser sobre o livro antes de decidir.</p>
+          <summary>Não encontrei o e-mail com o livro. E agora?<span class="mais" aria-hidden="true">+</span></summary>
+          <p>Confira primeiro a caixa de entrada do e-mail que você informou na compra e também as pastas de spam ou lixo eletrônico. Vale conferir se o e-mail foi digitado certinho na hora da compra, porque é para ele que a plataforma envia o PDF automaticamente após o pagamento.</p>
         </details>
       </div>
     </div>
@@ -389,19 +324,19 @@ footer a{font-weight:700;color:var(--green);text-decoration:none;padding:8px 4px
     <div class="final">
       <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="#e7d3a3" stroke-width="1.5" aria-hidden="true"><path d="M5 19C5 10 11 4.5 20 4c.5 9-5 15-14 15" stroke-linecap="round"/><path d="M5 19c3-6 7-9.5 11-11.5" stroke-linecap="round"/></svg>
       <h2>Comece hoje a viver a saúde, um passo de cada vez.</h2>
-      <p class="preco-final">E-book em PDF por apenas <b>R$ 9,90</b>, para todo o Brasil.</p>
+      <p class="preco-final">E-book em PDF por apenas <b>R$ 9,90</b>, enviado para o seu e-mail após o pagamento.</p>
       <div class="btn-row">
-        <a class="btn btn-wa" href="https://pay.kiwify.com.br/GI92UIO" target="_blank" rel="noreferrer">Comprar agora</a>
-        <a class="btn btn-ghost" href="#montar">Montar minha mensagem</a>
+        <a class="btn btn-comprar" href="https://pay.kiwify.com.br/GI92UIO" target="_blank" rel="noreferrer">Comprar agora</a>
+        <a class="btn btn-ghost" href="#como">Como recebo</a>
       </div>
       <div class="modelo">
         <p>Tem um livro ou produto para vender? A Toquesite monta uma página assim para você.</p>
-        <a class="btn btn-gold" href="https://wa.me/5511985604901?text=Ol%C3%A1!%20Quero%20uma%20p%C3%A1gina%20de%20vendas%20como%20a%20do%20livro%20Vivendo%20a%20Sa%C3%BAde." target="_blank" rel="noreferrer">Quero uma página assim</a>
+        <a class="btn btn-gold" href="https://www.toquesite.com.br" target="_blank" rel="noreferrer">Conhecer a Toquesite</a>
       </div>
     </div>
 
     <footer>
-      <p><strong>Vivendo a Saúde</strong>, de Marcelo Purcino — dúvidas pelo WhatsApp (11) 98560-4901</p>
+      <p><strong>Vivendo a Saúde</strong>, de Marcelo Purcino — e-book em PDF enviado por e-mail após a compra</p>
       <p>Página criada pela <a href="https://www.toquesite.com.br" target="_blank" rel="noreferrer">Toquesite</a> · Uma empresa Grupo Purcino</p>
     </footer>
   </div>
@@ -411,17 +346,15 @@ footer a{font-weight:700;color:var(--green);text-decoration:none;padding:8px 4px
   <div class="wrap barra-in">
     <div class="info">
       <b>Vivendo a Saúde</b>
-      <span>E-book em PDF · R$ 9,90 · acesso imediato</span>
+      <span>E-book em PDF · R$ 9,90 · envio por e-mail</span>
     </div>
-    <a class="btn btn-wa" href="https://pay.kiwify.com.br/GI92UIO" target="_blank" rel="noreferrer">Comprar agora</a>
+    <a class="btn btn-comprar" href="https://pay.kiwify.com.br/GI92UIO" target="_blank" rel="noreferrer">Comprar agora</a>
   </div>
 </div>
 
 <script>
 (function(){
   "use strict";
-  var WHATSAPP = "5511985604901";
-
   /* capa que acompanha o toque/mouse */
   var livro = document.getElementById("livro");
   var cena = livro.parentElement.parentElement;
@@ -460,59 +393,6 @@ footer a{font-weight:700;color:var(--green);text-decoration:none;padding:8px 4px
   });
   atualizarDia();
 
-  /* montador de mensagem */
-  var quero = "comprar";
-  var qtd = 1;
-  var opcoes = Array.prototype.slice.call(document.querySelectorAll("#opcoes-quero .opcao"));
-  var qtdValor = document.getElementById("qtd-valor");
-  var nome = document.getElementById("nome");
-  var cidade = document.getElementById("cidade");
-  var previa = document.getElementById("previa-texto");
-  var enviar = document.getElementById("enviar-wa");
-
-  function exemplares(){
-    return qtd === 1 ? "1 exemplar" : qtd + " exemplares";
-  }
-  function montar(){
-    var linhas = [];
-    var saudacao = nome.value.trim() ? "Olá! Meu nome é " + nome.value.trim() + "." : "Olá!";
-    linhas.push(saudacao);
-    if(quero === "comprar"){
-      linhas.push("Quero comprar " + exemplares() + " do e-book Vivendo a Saúde, em PDF, por R$ 9,90.");
-      linhas.push("Pode me confirmar como recebo o PDF depois da compra?");
-    } else if(quero === "preco"){
-      linhas.push("Vi que o e-book Vivendo a Saúde, em PDF, custa R$ 9,90" + (qtd > 1 ? " (" + exemplares() + ")" : "") + ". Pode me confirmar e me dizer como recebo?");
-    } else if(quero === "presente"){
-      linhas.push("Quero dar o e-book Vivendo a Saúde, em PDF, de presente (" + exemplares() + ", R$ 9,90 cada).");
-      linhas.push("Pode me ajudar a presentear?");
-    } else {
-      linhas.push("Tenho uma dúvida sobre o e-book Vivendo a Saúde, em PDF, de R$ 9,90. Pode me ajudar?");
-    }
-    if(cidade.value.trim()){
-      linhas.push("Sou de " + cidade.value.trim() + ".");
-    }
-    var texto = linhas.join("\n");
-    previa.textContent = texto;
-    enviar.href = "https://wa.me/" + WHATSAPP + "?text=" + encodeURIComponent(texto);
-    qtdValor.textContent = String(qtd);
-  }
-  opcoes.forEach(function(op){
-    op.addEventListener("click", function(){
-      opcoes.forEach(function(o){ o.setAttribute("aria-pressed", "false"); });
-      op.setAttribute("aria-pressed", "true");
-      quero = op.getAttribute("data-valor");
-      montar();
-    });
-  });
-  document.getElementById("qtd-menos").addEventListener("click", function(){
-    if(qtd > 1){ qtd--; montar(); }
-  });
-  document.getElementById("qtd-mais").addEventListener("click", function(){
-    if(qtd < 99){ qtd++; montar(); }
-  });
-  nome.addEventListener("input", montar);
-  cidade.addEventListener("input", montar);
-  montar();
 })();
 </script>
 </body>
